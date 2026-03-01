@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Travel Booking Marketplace',
     description: 'Enterprise B2B travel booking SaaS platform',
 }
-
+export const dynamic = "force-dynamic";
 export default function RootLayout({
     children,
 }: {
